@@ -12,8 +12,10 @@ class PostList extends React.Component
                         (
                             program =>
                             {
-                                return <Post name={program.name}
-                                      description={program.description}
+                                return <Post name = {program.name}
+                                      description = {program.description}
+                                      id          = {program.id}
+                                      removePost  = {this.props.removePost}
                                 />
                             }
                         )
